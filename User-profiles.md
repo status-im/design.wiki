@@ -1,4 +1,5 @@
-`User profiles below have not been validated. They are a culmination of Audience study and anecdotes. https://drive.google.com/open?id=1tUmrN3jH3XltzbQ2fu8n8VlJhUggEKWI `
+`User profiles below have not been validated. They are a culmination of Audience study and anecdotes. https://drive.google.com/open?id=1tUmrN3jH3XltzbQ2fu8n8VlJhUggEKWI 
+https://discuss.status.im/t/6-findings-from-user-research-in-seoul-nov-2018/856`
 
 
 1. Investors looking for alternatives to stock market / real estate (seen in Korea, tied to housing prices and barrier of entry to other investment models, and continuous live control)
