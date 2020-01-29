@@ -2,7 +2,7 @@
 Best design indicators are behavioral outcomes. These are intertwined with product definition, development and marketing. And don't make sense on their own. KPIs for the design team are therefore focused on being a 'good citizen' in the product team and influencing product roadmap.
 
 * Nr of UI labeled GH issues created that are implemented
-* Nr of times a redesign is required without the brief or technology having changed
+* Nr of design iterations of a single feature shortly after implementation
 * Nr of presented designs that are not yet on the roadmap
 * Nr of annotated designs made publicly available to non-CC 
 * Nr of outreach efforts to the wider design community (presentations, blog posts, tweets)
