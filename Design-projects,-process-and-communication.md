@@ -45,3 +45,16 @@ Design process is iterative and differs depending on the design ask. The  proces
 
 [Design checklist](https://docs.google.com/document/d/1umbtgnFjcGWwEHBCILKgGqO5H3A72eXxZrmMmhskNzs/edit?usp=sharing)
 
+## Team communication
+The design team has a weekly call with last week/this week updates and any other business. All communication follows a format where possible to limit reliance on individuals.
+
+**Chat channels**
+* Design internal +  - Early feedback on designs, design topics, venting and chit-chat
+* Design external - Q&A that is not product specific or about projects that don't have a dedicated channel (yet)
+* OOO-vacation - Ping to inform each other when out or otherwise unavailable
+
+**Meetups**
+* The team aims to hold dedicated design meetups 2-3 times a year. Where possible as extension or before product team meetups.
+
+### Cross product
+Requirements for other projects flagged in design weekly. Relevant designer will champion and prioritize with PM and circle back to the requester.
