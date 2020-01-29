@@ -1,7 +1,7 @@
 The team currently consists of:
 
 * Maciej - Product design Core
-* Andrei - Product design Keycard/Payment network)
+* Andrei - Product design Keycard/Payment network
 * Simon - Product design Teller/Embark
 * Hester - Design team lead/Strategy/UX
 
