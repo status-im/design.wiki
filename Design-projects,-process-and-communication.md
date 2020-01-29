@@ -21,24 +21,24 @@ Every project is different, the table below shows a rough distinction between pr
 Design process is iterative and differs depending on the design ask. The  process outlined below describes the most common process within Status.
 
 
-1. Janitor creates a design epic and story(-ies) in pivotal; including order of use cases to be covered.
+1. Designer, PM or team lead creates a design epic and story(-ies); including order of use cases to be covered.
 1. Designer works on concept designs in [Figma](https://www.figma.com/file/cb4p8AxLtTF3q1L6JYDnKN15/Index?node-id=22%3A0).
 1. Designer collects feedback from design team, and others when relevant, on concepts. Either 1:1, in a call or by tagging in Figma.
-2. Janitor updates design story to use cases covered by the design
+2. Designer, PM or team lead updates design story to use cases covered by the design
 
 ### Tech Review
-5. Janitor organizes a review with the relevant technical team lead, and others if necessary. Tech reviews are needed for new features, and any M-XL sized features. 
+5. Designer, PM or team lead organizes a review with the relevant technical team lead, and others if necessary. Tech reviews are needed for new features, and any M-XL sized features. 
 5.  Designer updates design if needed.
 
 ### Design Review
-7. Janitor organizes **Design Review**. Objective depends on state and complexity of design; Can be OK for handoff or collecting feedback in Research phase. Attendees: Designer, Developer, Nabil, Rachel, Hester.
+7. Designer, PM or team lead organizes **Design Review**. Objective depends on state and complexity of design; Can be OK for handoff or collecting feedback in Research phase. Attendees: Designer, Developer, Nabil, Rachel, Hester.
 3. Designer updates design if needed (includes coordination of final copy).
-4. Janitor organizes a **Design > Dev** handoff call if needed.
+4. Designer, PM or team lead organizes a **Design > Dev** handoff call if needed.
 1. Designer adds himself to relevant GitHub issue and shares the design files 
 1. Designer continues to monitor implementation activities
 5. Designer follows up to troubleshoot any questions during development and provide any additional specifications, components, screens if needed.
 1. Designer reviews implementation; **Dev > Design**
-1. Design story is closed in pivotal after PR is merged or further UI changes are highly unlikely.
+1. Design story is closed after PR is merged or further UI changes are highly unlikely.
 
 
 [Design review template](https://notes.status.im/vaBSUJ00RLG5lwtYzp9yPg) 
@@ -58,3 +58,9 @@ The design team has a weekly call with last week/this week updates and any other
 
 ### Cross product
 Requirements for other projects flagged in design weekly. Relevant designer will champion and prioritize with PM and circle back to the requester.
+
+### Education
+We invite other CC's for study calls/sessions. 
+* Communication protocols - Yenda
+* Smart contracts - Richard
+* Account contracts and Secret multisig - Ricardo
