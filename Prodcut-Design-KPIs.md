@@ -12,7 +12,9 @@ Best design indicators are behavioral outcomes. These are intertwined with produ
 * UI issues on backlog never exceed.... nr of issues
 
 
-## Short-term, perceived experience product KPIs
+## Short-term product KPIs
+There are a few self-report measure we can look at to measure product experience. This does not relate to outcome (financial freedom, free communication, etc in any way, but can give an indication of how given experience tradeoffs, people experience the product itself when used for a short time.
+
 Benchmarking UMUX-LITE or [SEQ](https://measuringu.com/seq10/) against other products (https://www.mint.com/)
 * Overall, using the app was...? (Very difficult - Very easy | 7-point scale)
 * UMUX01: This system’s capabilities meet my requirements.
