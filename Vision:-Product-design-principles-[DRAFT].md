@@ -10,3 +10,4 @@
 ## Organizational
 * We ask questions
 * We are proactive in showing what could be
+* We educate ourselves
