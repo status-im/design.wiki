@@ -5,6 +5,8 @@ The team currently consists of:
 * Simon - Product design Teller/Embark
 * Hester - Design team lead/Strategy/UX
 
+Product designers are embedded in product teams in order to provide support during all phases of product development (product definition, concept design, UI design, implementation support). The design team safeguards the compentency as well as cross product experience.
+
 ### Product designer
 * Distill complex features and workflows into simple intuitive experiences 
 * Continuously seek and prioritize design needs for the product and engineering teams.
