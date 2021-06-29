@@ -1,9 +1,10 @@
 The team currently consists of:
 
-* Maciej - Product design Core
-* John - Product design architect
-* Simon - Product design Teller/Embark
-* Hester - Design team lead/Strategy/UX
+* Carl - Product lead Wallet & Key management
+* John - Product Strategy
+* Maciej - Product design Core Mobile
+* Simon - Product design Core Desktop
+* Hester - UX research
 
 Product designers are embedded in product teams in order to provide support during all phases of product development (product definition, concept design, UI design, implementation support). The design team safeguards the competency as well as cross product experience.
 
